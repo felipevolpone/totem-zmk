@@ -3,8 +3,8 @@
 
 #define CONFIG_WIRELESS
 
-#define X_LB    &kp LG(SPACE)
-#define X_RB    &kp LC(LS(LA(LGUI)))
+#define X_LB    &kp LG(GRAVE)
+#define X_RB    &kp LG(SPACE)
 
 #define X_LH    &kp RGUI
 #define X_RH    &kp LGUI
